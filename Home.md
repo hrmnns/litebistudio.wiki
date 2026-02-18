@@ -1,5 +1,3 @@
-# Welcome to LiteBI Studio
-
 **LiteBI Studio** is a lightweight, browser-based Business Intelligence (BI) and analytics platform. Designed with privacy and performance in mind, it allows you to analyze, visualize, and manage your data directly in your browser without ever sending it to a server.
 
 
