@@ -49,9 +49,9 @@ To get started with development locally:
 
 ## 📖 Documentation Sections
 
-*   [How to Use](How-to-Use) (Coming soon)
-*   [Data Import & Schema](Data-Import-&-Schema) (Coming soon)
-*   [Database Maintenance](Database-Maintenance) (Coming soon)
-*   [Developer Guide](Developer-Guide) (Coming soon)
+*   [How to Use](How-to-Use)
+*   [Data Import & Schema](Data-Import-&-Schema)
+*   [Database Maintenance](Database-Maintenance)
+*   [Developer Guide](Developer-Guide)
 
-*© 2026 cherware.de, LiteBI Studio Project. Released under the MIT License.*
+*© 2026 <a href="https://www.cherware.de">cherware.de</a>, LiteBI Studio Project. Released under the <a href="https://github.com/hrmnns/litebistudio/blob/10fc4285547ea09590f46b05a114883a9ba237c8/LICENSE">MIT License</a>.*
