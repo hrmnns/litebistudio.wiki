@@ -1,5 +1,3 @@
-# Data Import & Schema
-
 LiteBI Studio is designed to make data ingestion seamless. This page explains how the "Smart Import" works and how your data is structured within the local database.
 
 ## 📥 Smart Import Engine
