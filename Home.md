@@ -54,4 +54,4 @@ To get started with development locally:
 *   [Database Maintenance](Database-Maintenance)
 *   [Developer Guide](Developer-Guide)
 
-*© 2026 <a href="https://www.cherware.de">cherware.de</a>, LiteBI Studio Project. Released under the <a href="https://github.com/hrmnns/litebistudio/blob/10fc4285547ea09590f46b05a114883a9ba237c8/LICENSE">MIT License</a>.*
+*© 2026 [cherware.de](https://www.cherware.de), LiteBI Studio Project. Released under the [MIT License](https://github.com/hrmnns/litebistudio/blob/10fc4285547ea09590f46b05a114883a9ba237c8/LICENSE)*
