@@ -1,5 +1,3 @@
-# How to Use LiteBI Studio
-
 This guide explains the core features of LiteBI Studio and how to get the most out of your local BI platform.
 
 ## 📊 Managing Your Dashboard
