@@ -1,57 +1,26 @@
-**LiteBI Studio** is a lightweight, browser-based Business Intelligence (BI) and analytics platform. Designed with privacy and performance in mind, it allows you to analyze, visualize, and manage your data directly in your browser without ever sending it to a server.
+# LiteBI Studio Wiki
 
+LiteBI Studio is a browser-based BI workspace for analyzing, visualizing, and reporting local data.
 
-## 🚀 Key Features
+This wiki is maintained from the repository source folder:
 
-- **Privacy First**: All data is stored and processed locally in your browser. No server-side storage, no cloud-dependency.
-- **SQLite Power**: Uses **SQLite WASM** technology for high-performance database operations directly in the browser tab.
-- **Smart Import**: Analyze and import Excel files effortlessly. The system automatically detects structures and creates matching tables.
-- **Advanced Querying**: Build complex SQL queries or use the visual builder to create meaningful reports.
-- **Custom Dashboards**: Organize your reports and system metrics into personalized dashboards.
-- **Offline Ready**: Once loaded, LiteBI Studio works completely offline.
-- **Local Security**: Protect your data with an optional App-PIN.
+- `docs/wiki/`
 
-## 🛠️ Technology Stack
+## Start Here
 
-LiteBI Studio is built using a modern, efficient stack:
+- [User Guide](Getting-Started)
+- [Concept Guide](Concept-Guide)
+- [Admin / Technical Appendix](Admin-Technical-Appendix)
 
-*   **Frontend**: React 19 + TypeScript
-*   **Database**: SQLite (via `@sqlite.org/sqlite-wasm`)
-*   **Styling**: Tailwind CSS
-*   **Icons**: Lucide React
-*   **Build Tool**: Vite
-*   **State & Drag-Drop**: `@dnd-kit`
+## How This Wiki Is Organized
 
-## 🏁 Quick Start
+- **User Guide**: What the tool can do and how to use each page
+- **Concept Guide**: How the platform is designed and why
+- **Admin / Technical Appendix**: Operational and release details for maintainers
 
-To get started with development locally:
+If you are using LiteBI for the first time, start with [Getting Started](Getting-Started).
 
-1.  **Clone the repository**:
-    ```bash
-    git clone https://github.com/hrmnns/litebistudio.git
-    cd litebistudio
-    ```
+## Ownership
 
-2.  **Install dependencies**:
-    ```bash
-    npm install
-    ```
-
-3.  **Run the development server**:
-    ```bash
-    npm run dev
-    ```
-
-4.  **Build for production**:
-    ```bash
-    npm run build
-    ```
-
-## 📖 Documentation Sections
-
-*   [How to Use](How-to-Use)
-*   [Data Import & Schema](Data-Import-&-Schema)
-*   [Database Maintenance](Database-Maintenance)
-*   [Developer Guide](Developer-Guide)
-
-*© 2026 [cherware.de](https://www.cherware.de), LiteBI Studio Project. Released under the [MIT License](https://github.com/hrmnns/litebistudio/blob/10fc4285547ea09590f46b05a114883a9ba237c8/LICENSE).*
+- Primary owner: LiteBI maintainers
+- Source of truth: `docs/wiki/` in the main repository
